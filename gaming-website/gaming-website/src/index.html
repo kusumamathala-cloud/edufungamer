@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EduFun Games - Learn While You Play!</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>EduFun Games</h1>
+        <nav>
+            <a href="{{ url_for('index') }}" class="active">Home</a>
+            <a href="{{ url_for('about') }}">About</a>
+            <a href="{{ url_for('games') }}">Games</a>
+            <a href="{{ url_for('contact') }}">Contact</a>
+        </nav>
+    </header>
+    
+    <div class="container">
+        <h2>Welcome to EduFun Games!</h2>
+        <p>
+            Unlock fun and learning with our collection of educational games. Whether you want to boost your math skills, test your memory, or improve your vocabulary, EduFun Games is the place to learn while you play!
+        </p>
+        
+        <div class="welcome-features">
+            <h3>Why Choose EduFun Games?</h3>
+            <div class="features-grid">
+                <div class="feature">
+                    <h4>🎮 Interactive Learning</h4>
+                    <p>Engage with educational content through fun, interactive games that make learning enjoyable.</p>
+                </div>
+                <div class="feature">
+                    <h4>📚 Multiple Subjects</h4>
+                    <p>From mathematics to geography, vocabulary to memory skills - we cover various educational areas.</p>
+                </div>
+                <div class="feature">
+                    <h4>📱 Responsive Design</h4>
+                    <p>Play on any device - desktop, tablet, or mobile. Our games work perfectly everywhere.</p>
+                </div>
+                <div class="feature">
+                    <h4>🎯 Skill Development</h4>
+                    <p>Track your progress and improve your skills with our scoring and feedback system.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="cta-section">
+            <h3>Ready to Start Learning?</h3>
+            <p>Explore our games and begin your educational journey today!</p>
+            <div class="cta-buttons">
+                <a href="{{ url_for('games') }}" class="cta-button">Play Games</a>
+                <a href="{{ url_for('about') }}" class="cta-button secondary">Learn More</a>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        &copy; 2025 EduFun Games. All games coded by hand for educational fun!
+    </footer>
+    
+    <script src="{{ url_for('static', filename='scripts/main.js') }}"></script>
+</body>
+</html>

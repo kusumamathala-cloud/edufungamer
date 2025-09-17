@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About - EduFun Games</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>EduFun Games</h1>
+        <nav>
+            <a href="{{ url_for('index') }}">Home</a>
+            <a href="{{ url_for('about') }}" class="active">About</a>
+            <a href="{{ url_for('games') }}">Games</a>
+            <a href="{{ url_for('contact') }}">Contact</a>
+        </nav>
+    </header>
+    
+    <div class="container">
+        <h2>About EduFun Games</h2>
+        <p>
+            <b>EduFun Games</b> is a personal project created to make learning enjoyable. Each game on this site is coded from scratch, aiming to provide a unique and engaging experience for all ages. Challenge yourself and discover how enjoyable education can be!
+        </p>
+        
+        <h3>Our Mission</h3>
+        <p>
+            We believe that learning should be fun and accessible to everyone. Our games are designed to help you develop various skills while having a great time. From math and memory to vocabulary and geography, there's something for everyone.
+        </p>
+        
+        <h3>Features</h3>
+        <ul>
+            <li>Educational games for all ages</li>
+            <li>No downloads required - play directly in your browser</li>
+            <li>Progressive difficulty levels</li>
+            <li>Score tracking and feedback</li>
+            <li>Mobile-friendly design</li>
+        </ul>
+        
+        <h3>Games Available</h3>
+        <ul>
+            <li><strong>Math Quiz:</strong> Test your arithmetic skills</li>
+            <li><strong>Memory Flip:</strong> Improve your memory and concentration</li>
+            <li><strong>Word Builder:</strong> Enhance your vocabulary</li>
+            <li><strong>Capital Cities:</strong> Learn world geography</li>
+        </ul>
+        
+        <h3>Technology Used</h3>
+        <ul>
+            <li><strong>Backend:</strong> Flask (Python)</li>
+            <li><strong>Frontend:</strong> HTML5, CSS3, JavaScript</li>
+            <li><strong>Design:</strong> Responsive web design with modern gradients</li>
+            <li><strong>Features:</strong> Client-side game logic, no database required</li>
+        </ul>
+        
+        <h3>Project Goals</h3>
+        <p>
+            This project was created with the following goals in mind:
+        </p>
+        <ul>
+            <li>Make learning fun and interactive</li>
+            <li>Provide educational content for all skill levels</li>
+            <li>Create a responsive design that works on all devices</li>
+            <li>Demonstrate modern web development practices</li>
+            <li>Offer a platform for continuous learning and improvement</li>
+        </ul>
+    </div>
+    
+    <footer>
+        &copy; 2025 EduFun Games. All games coded by hand for educational fun!
+    </footer>
+</body>
+</html>

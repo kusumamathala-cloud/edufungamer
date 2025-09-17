@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Games - EduFun Games</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>EduFun Games</h1>
+        <nav>
+            <a href="{{ url_for('index') }}">Home</a>
+            <a href="{{ url_for('about') }}">About</a>
+            <a href="{{ url_for('games') }}" class="active">Games</a>
+            <a href="{{ url_for('contact') }}">Contact</a>
+        </nav>
+    </header>
+    
+    <div class="container">
+        <h2>Our Educational Games</h2>
+        <p>Choose from our collection of fun and educational games designed to help you learn while having a great time!</p>
+        
+        <div class="game-list">
+            <div class="game">
+                <h3>Math Quiz</h3>
+                <p>Test your math skills with random addition, subtraction, multiplication, and division questions. Perfect for improving arithmetic abilities!</p>
+                <ul>
+                    <li>Random question generation</li>
+                    <li>Four basic operations</li>
+                    <li>Score tracking</li>
+                    <li>Immediate feedback</li>
+                </ul>
+                <button onclick="showGame('math')">Play Math Quiz</button>
+            </div>
+            
+            <div class="game">
+                <h3>Memory Flip</h3>
+                <p>Sharpen your memory by matching pairs of cards in as few moves as possible. Great for improving concentration and memory skills!</p>
+                <ul>
+                    <li>4x2 card grid</li>
+                    <li>Move counter</li>
+                    <li>Visual feedback</li>
+                    <li>Progressive difficulty</li>
+                </ul>
+                <button onclick="showGame('memory')">Play Memory Flip</button>
+            </div>
+            
+            <div class="game">
+                <h3>Word Builder</h3>
+                <p>Improve your vocabulary! Rearrange scrambled letters to form the correct word. Enhance your language skills!</p>
+                <ul>
+                    <li>10 rounds per game</li>
+                    <li>Scrambled word puzzles</li>
+                    <li>Score percentage</li>
+                    <li>Educational word list</li>
+                </ul>
+                <button onclick="showGame('word')">Play Word Builder</button>
+            </div>
+            
+            <div class="game">
+                <h3>Capital Cities</h3>
+                <p>Test your geography! Match each country with its capital city. Learn about world geography in an interactive way!</p>
+                <ul>
+                    <li>Multiple choice format</li>
+                    <li>15 countries included</li>
+                    <li>Random question order</li>
+                    <li>Educational content</li>
+                </ul>
+                <button onclick="showGame('capital')">Play Capital Cities</button>
+            </div>
+        </div>
+        
+        <div id="gameArea" style="margin-top:2rem;"></div>
+        
+        <div class="game-stats">
+            <h3>Game Statistics</h3>
+            <div class="stats-grid">
+                <div class="stat">
+                    <h4>4</h4>
+                    <p>Different Games</p>
+                </div>
+                <div class="stat">
+                    <h4>10+</h4>
+                    <p>Rounds per Game</p>
+                </div>
+                <div class="stat">
+                    <h4>15</h4>
+                    <p>Countries in Geography</p>
+                </div>
+                <div class="stat">
+                    <h4>100%</h4>
+                    <p>Educational Value</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        &copy; 2025 EduFun Games. All games coded by hand for educational fun!
+    </footer>
+    
+    <script src="{{ url_for('static', filename='scripts/main.js') }}"></script>
+</body>
+</html>
